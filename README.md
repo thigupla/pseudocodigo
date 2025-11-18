@@ -1,4 +1,4 @@
-# pseudocodigo
+```mermaid
 graph TD
     A[INICIO] --> B{Declarar Variables: Distancia, Horas, Minutos, TiempoTotalMinutos, TiempoMedioPorKm};
     B --> C[Asignar Valores: Distancia=42.195, Horas=2, Minutos=25];
@@ -6,3 +6,4 @@ graph TD
     D --> E[TiempoMedioPorKm = TiempoTotalMinutos / Distancia];
     E --> F[ESCRIBIR TiempoMedioPorKm];
     F --> G[FIN];
+```
