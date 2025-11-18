@@ -6,4 +6,4 @@ graph TD
     D --> E[TiempoMedioPorKm = TiempoTotalMinutos / Distancia];
     E --> F[ESCRIBIR TiempoMedioPorKm];
     F --> G[FIN];
-```
+```.
